@@ -89,3 +89,10 @@ The free add-on and the Pro Suite can live in the same Blender install. The add-
 
 - **License:** [GNU General Public License v3.0 or later](LICENSE) for the free add-on in this repository. The optional Pro Suite is a separate commercial download from Creem.
 - **Support:** `support@crismon.studio`
+
+## More from Crismon Studio
+
+- [PPTX Exporter](https://community.obsidian.md/plugins/pptx-exporter), an Obsidian plugin that turns Markdown notes into editable PowerPoint presentations.
+- [Moonlit Ink Atlas](https://community.obsidian.md/plugins/moonlit-ink-atlas), an Obsidian plugin that shows your vault as an offline 3D knowledge graph in Oriental ink-wash and moonlit styles.
+- [InkHue](https://isaneslctxuy.github.io/inkhue/), a free daily puzzle about traditional Chinese colors.
+- [SelfHost Automation Atlas](https://isaneslctxuy.github.io/selfhost-atlas/), a free index of self-hosted automation projects and n8n workflow scenarios.
