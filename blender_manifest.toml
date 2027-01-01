@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+id = "ink_and_wash_npr"
+version = "1.0.0"
+name = "Ink & Wash NPR"
+tagline = "Procedural ink wash and mineral shanshui NPR shader generator"
+maintainer = "Crismon Studio <support@crismon.studio>"
+type = "add-on"
+
+website = "https://github.com/isaneslctxuy/ink-and-wash-npr"
+tags = ["Material", "Node", "Render"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+copyright = [
+  "2026 Crismon Studio",
+]
